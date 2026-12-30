@@ -1,113 +1,165 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Hydrology & Forecasting — C‑Hy(drology)Dro(ught)</title>
-  <meta name="description" content="C‑Hy(drology)Dro(ught) — an open-source hub for hydrology, forecasting, and drought tools maintained by CIMA Research Foundation."/>
-  <link rel="icon" href="assets/cima-logo.png" />
-  <link rel="stylesheet" href="assets/styles.css" />
-</head>
-<body>
-  <a class="skip-link" href="#content">Skip to content</a>
-
-  <header class="header">
-    <div class="container">
-      <div class="brand">
-        <img src="assets/cima-logo.png" alt="CIMA Research Foundation logo" />
-        <div>
-          <h1>C‑Hy(drology)Dro(ught)</h1>
-          <p>Open-source hub for hydrology, forecasting, and drought tools (c-hydro)</p>
-        </div>
-      </div>
-
-      <nav class="nav" aria-label="Primary">
-          <a href="index.html">Home</a>
-          <a href="hydrology.html" aria-current="page">Hydrology & Forecasting</a>
-          <a href="drought.html">Drought</a>
-          <a href="other.html">Other</a>
-          <a href="workflows.html">Workflows</a>
-          <a href="https://github.com/c-hydro">GitHub Org</a>
-          <a href="https://www.cimafoundation.org/en/">CIMA</a>
-      </nav>
-
-      <section class="hero">
-        <h2>Hydrology & Forecasting</h2>
-        <p>HMC, Flood‑PROOFS components, S3M cryospheric model and wrappers.</p>
-      </section>
-    </div>
-  </header>
-
-  <main id="content" class="main">
-    <div class="container">
-      <section>
-  <h2 class="section-title">Hydrology & Forecasting repositories</h2>
-  <p class="lead">
-    Models and wrappers for hydrological simulation, operational forecasting chains, and cryospheric components.
-  </p>
-
-  <div class="note">
-    <b>Tags drive classification:</b> only repositories explicitly tagged <code>#hydrology</code> or <code>#drought</code>
-    appear in their respective area pages. All repositories without those tags are listed in <a href="other.html"><b>Other tools</b></a>.
-  </div>
-
-  <label style="display:block; margin: 0 0 12px;">
-    <span style="font-weight:700;">Filter</span><br/>
-    <input data-filter type="search" placeholder="Type to filter (e.g., HMC, S3M, wrapper)..."
-      style="width:min(560px,100%); padding:10px 12px; border-radius:12px; border:1px solid var(--border);" />
-  </label>
-
-  <div class="grid">
-    
-        <article class="card" data-card data-haystack="HMC (Next Generation) Hydrological Model Continuum — Next Generation implementation. Hydrology Model core Python">
-          <h3>HMC (Next Generation)</h3>
-          <p>Hydrological Model Continuum — Next Generation implementation.</p>
-          <div class="badges"><span class="badge">#hydrology</span><span class="badge">Hydrology</span><span class="badge">Model core</span><span class="badge">Python</span></div>
-          <div class="actions"><a class="btn primary" href="https://github.com/c-hydro/hmc">Repository</a> <a class="btn" href="https://github.com/c-hydro/hmc-dev">Legacy Fortran sources (hmc-dev)</a></div>
-        </article>
-
-        <article class="card" data-card data-haystack="Flood-PROOFS: fp-hmc Python wrapper for the Continuum (HMC) simulation component in the Flood‑PROOFS forecasting chain. Hydrology Forecasting chain Python/Fortran">
-          <h3>Flood-PROOFS: fp-hmc</h3>
-          <p>Python wrapper for the Continuum (HMC) simulation component in the Flood‑PROOFS forecasting chain.</p>
-          <div class="badges"><span class="badge">#hydrology</span><span class="badge">Hydrology</span><span class="badge">Forecasting chain</span><span class="badge">Python/Fortran</span></div>
-          <div class="actions"><a class="btn primary" href="https://github.com/c-hydro/fp-hmc">Repository</a></div>
-        </article>
-
-        <article class="card" data-card data-haystack="S3M (model sources) Spatially explicit, hydrology‑oriented cryospheric model to reconstruct seasonal snow and glacier evolution; can be coupled with distributed hydrologic models. Cryosphere Snow & glacier Fortran">
-          <h3>S3M (model sources)</h3>
-          <p>Spatially explicit, hydrology‑oriented cryospheric model to reconstruct seasonal snow and glacier evolution; can be coupled with distributed hydrologic models.</p>
-          <div class="badges"><span class="badge">#hydrology</span><span class="badge">Cryosphere</span><span class="badge">Snow & glacier</span><span class="badge">Fortran</span></div>
-          <div class="actions"><a class="btn primary" href="https://github.com/c-hydro/s3m-dev">Repository</a></div>
-        </article>
-
-        <article class="card" data-card data-haystack="Flood-PROOFS: fp-s3m Python wrapper package for running S3M in operational modelling systems. Cryosphere Wrapper Python">
-          <h3>Flood-PROOFS: fp-s3m</h3>
-          <p>Python wrapper package for running S3M in operational modelling systems.</p>
-          <div class="badges"><span class="badge">#hydrology</span><span class="badge">Cryosphere</span><span class="badge">Wrapper</span><span class="badge">Python</span></div>
-          <div class="actions"><a class="btn primary" href="https://github.com/c-hydro/fp-s3m">Repository</a></div>
-        </article>
-  </div>
-
-  <div class="note">
-    
-  </div>
-</section>
-    </div>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="row">
-        <small>
-          Maintained by the <a href="https://github.com/c-hydro">c-hydro</a> GitHub organization — CIMA Research Foundation.
-        </small>
-        <small>
-          License info and contribution guidelines are available in each repository.
-        </small>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/site.js" defer></script>
-</body>
-</html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hydro · C-Hydro | CIMA Research Foundation</title>
+<meta name="description" content="Forecasting, catchment models, snow and flood mapping. Find package source code, READMEs, documentation and releases.">
+<link rel="icon" href="assets/cima-logo-white.png">
+<link rel="stylesheet" href="assets/styles.css"><script defer src="assets/site.js"></script>
+</head><body>
+<a class="skip" href="#content">Skip to content</a>
+<aside><div class="brand"><a href="index.html"><img src="assets/cima-logo-white.png" alt="CIMA Research Foundation"><b>C-Hydro</b></a>
+<button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button></div>
+<nav id="navigation" aria-label="Main"><h2>Catalogue</h2><a href="index.html">All packages<span>43</span></a><a href="hydrology.html" aria-current="page">Hydro<span>27</span></a><a href="drought.html">Drought<span>4</span></a><a href="other.html">Supporting tools<span>12</span></a><a href="workflows.html">Workflows<span></span></a>
+<h2>Resources</h2><a href="https://github.com/c-hydro">GitHub organization ↗</a>
+<a href="https://www.cimafoundation.org/en/">CIMA Foundation ↗</a>
+<a href="https://github.com/c-hydro/c-hydro.github.io/issues">Suggest an update ↗</a></nav></aside>
+<main id="content">
+<div class="crumb"><div><a href="index.html">C-Hydro</a> &nbsp; / &nbsp; Hydro</div><a href="https://github.com/c-hydro/c-hydro.github.io/blob/main/catalogue.json">View on GitHub ↗</a></div>
+<header class="hero"><img src="assets/CVA-170.jpg" alt="Alpine lake below snow-streaked mountain ridges">
+<div><h1>Hydro</h1><p>Forecasting, catchment models, snow and flood mapping</p></div></header>
+<div class="filters" hidden>
+<label class="search"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" aria-label="Search packages" placeholder="Search by name, model or task"></label>
+<select aria-label="Language or data"><option value="">All languages</option><option>Data</option><option>Fortran</option><option>Jupyter Notebook</option><option>MATLAB</option><option>Python</option><option>Shell</option></select>
+<label class="check"><input type="checkbox"> With docs</label>
+</div>
+<div id="result" aria-live="polite"></div><button hidden id="clear">Clear filters</button><section data-area id="hydrology">
+<h2><a href="hydrology.html">Hydro</a> <span>27</span></h2>
+<div class="grid"><article class="card" data-card id="shybox" data-language="Python" data-docs="1">
+<div class="top"><h3><a href="https://github.com/c-hydro/shybox">SHYBOX</a></h3><span class="version" title="main/1.7.7"><a href="https://github.com/c-hydro/shybox/releases/tag/main/1.7.7">Release 1.7.7</a></span></div>
+<div class="meta">shybox · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Combine station observations, forecasts and snow models in reproducible hydrological workflows.</p>
+<div class="links"><a href="https://github.com/c-hydro/shybox">Code</a><a href="https://github.com/c-hydro/shybox#readme">README</a><a href="https://shybox.readthedocs.io/en/latest/index.html">Read the Docs</a></div><div class="related">Related &nbsp;<a href="hydrology.html#shydata">SHYDATA</a> · <a href="hydrology.html#hmc-dev">HMC Fortran</a> · <a href="hydrology.html#s3m-dev">S3M</a></div>
+</article><article class="card" data-card id="shydata" data-language="Data" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/shydata">SHYDATA</a></h3><span class="version" title="v0.0.4"><a href="https://github.com/c-hydro/shydata/releases/tag/v0.0.4">Release 0.0.4</a></span></div>
+<div class="meta">shydata · Data · <a href="hydrology.html">#hydrology</a></div>
+<p>Download versioned example datasets for running and comparing SHYBOX workflows.</p>
+<div class="links"><a href="https://github.com/c-hydro/shydata">Code</a><a href="https://github.com/c-hydro/shydata#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#shybox">SHYBOX</a></div>
+</article><article class="card" data-card id="hmc" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/hmc">HMC</a></h3></div>
+<div class="meta">hmc · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Explore the next generation of the Hydrological Model Continuum for flood forecasting.</p>
+<div class="links"><a href="https://github.com/c-hydro/hmc">Code</a><a href="https://github.com/c-hydro/hmc#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-dev">HMC Fortran</a></div>
+</article><article class="card" data-card id="hmc-dev" data-language="Fortran" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/hmc-dev">HMC Fortran</a></h3><span class="version" title="v3.4.3"><a href="https://github.com/c-hydro/hmc-dev/releases/tag/v3.4.3">Release 3.4.3</a></span></div>
+<div class="meta">hmc-dev · Fortran · <a href="hydrology.html">#hydrology</a></div>
+<p>Simulate runoff, soil moisture, snow and river routing with the distributed Continuum model.</p>
+<div class="links"><a href="https://github.com/c-hydro/hmc-dev">Code</a><a href="https://github.com/c-hydro/hmc-dev#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#fp-hmc">HMC wrapper</a> · <a href="hydrology.html#hmc-datasets">HMC datasets</a></div>
+</article><article class="card" data-card id="s3m-dev" data-language="Fortran" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/s3m-dev">S3M</a></h3><span class="version" title="v5.3.4"><a href="https://github.com/c-hydro/s3m-dev/releases/tag/v5.3.4">Release 5.3.4</a></span></div>
+<div class="meta">s3m-dev · Fortran · <a href="hydrology.html">#hydrology</a></div>
+<p>Model seasonal snow and glacier evolution and couple meltwater estimates to hydrological simulations.</p>
+<div class="links"><a href="https://github.com/c-hydro/s3m-dev">Code</a><a href="https://github.com/c-hydro/s3m-dev#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#fp-s3m">S3M wrapper</a> · <a href="hydrology.html#shygeo">SHYGEO</a></div>
+</article><article class="card" data-card id="flomart" data-language="Python" data-docs="1">
+<div class="top"><h3><a href="https://github.com/c-hydro/flomart">FloMart</a></h3><span class="version" title="v2.3.5"><a href="https://github.com/c-hydro/flomart/releases/tag/v2.3.5">Release 2.3.5</a></span></div>
+<div class="meta">flomart · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Map flood hazards in near real time from hydrometeorological forecasts.</p>
+<div class="links"><a href="https://github.com/c-hydro/flomart">Code</a><a href="https://github.com/c-hydro/flomart#readme">README</a><a href="https://flomart.readthedocs.io/en/latest/">Read the Docs</a></div><div class="related">Related &nbsp;<a href="hydrology.html#reflex">REFlEx</a></div>
+</article><article class="card" data-card id="fp-hyde" data-language="Python" data-docs="1">
+<div class="top"><h3><a href="https://github.com/c-hydro/fp-hyde">HyDE</a></h3><span class="version" title="v2.1.0"><a href="https://github.com/c-hydro/fp-hyde/releases/tag/v2.1.0">Release 2.1.0</a></span></div>
+<div class="meta">fp-hyde · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Prepare observations and forecasts for Flood-PROOFS modelling chains.</p>
+<div class="links"><a href="https://github.com/c-hydro/fp-hyde">Code</a><a href="https://github.com/c-hydro/fp-hyde#readme">README</a><a href="https://fp-hyde.readthedocs.io/en/latest/">Read the Docs</a></div><div class="related">Related &nbsp;<a href="hydrology.html#fp-hat">HAT</a> · <a href="hydrology.html#fp-hmc">HMC wrapper</a></div>
+</article><article class="card" data-card id="fp-hmc" data-language="Python" data-docs="1">
+<div class="top"><h3><a href="https://github.com/c-hydro/fp-hmc">HMC wrapper</a></h3><span class="version" title="v3.2.0"><a href="https://github.com/c-hydro/fp-hmc/releases/tag/v3.2.0">Release 3.2.0</a></span></div>
+<div class="meta">fp-hmc · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Configure and run Continuum from Python in operational forecasting systems.</p>
+<div class="links"><a href="https://github.com/c-hydro/fp-hmc">Code</a><a href="https://github.com/c-hydro/fp-hmc#readme">README</a><a href="https://fp-hmc.readthedocs.io/en/latest/index.html">Read the Docs</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-dev">HMC Fortran</a></div>
+</article><article class="card" data-card id="fp-s3m" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/fp-s3m">S3M wrapper</a></h3><span class="version" title="v1.3.1"><a href="https://github.com/c-hydro/fp-s3m/tree/v1.3.1">Tag 1.3.1</a></span></div>
+<div class="meta">fp-s3m · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Launch and manage S3M simulations from Python.</p>
+<div class="links"><a href="https://github.com/c-hydro/fp-s3m">Code</a><a href="https://github.com/c-hydro/fp-s3m#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#s3m-dev">S3M</a></div>
+</article><article class="card" data-card id="prism" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/prism">PRISM</a></h3><span class="version" title="v1.0.0"><a href="https://github.com/c-hydro/prism/tree/v1.0.0">Tag 1.0.0</a></span></div>
+<div class="meta">prism · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Interpolate station rainfall measurements onto grids for hydrological models.</p>
+<div class="links"><a href="https://github.com/c-hydro/prism">Code</a><a href="https://github.com/c-hydro/prism#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#shybox">SHYBOX</a></div>
+</article><article class="card" data-card id="rfarm" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/rfarm">RainFARM</a></h3><span class="version" title="v4.5.0"><a href="https://github.com/c-hydro/rfarm/releases/tag/v4.5.0">Release 4.5.0</a></span></div>
+<div class="meta">rfarm · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Downscale precipitation fields into ensembles of finer-scale rainfall scenarios.</p>
+<div class="links"><a href="https://github.com/c-hydro/rfarm">Code</a><a href="https://github.com/c-hydro/rfarm#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#shybox">SHYBOX</a></div>
+</article><article class="card" data-card id="reflex" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/reflex">REFlEx</a></h3><span class="version" title="v2.1.0"><a href="https://github.com/c-hydro/reflex/tree/v2.1.0">Tag 2.1.0</a></span></div>
+<div class="meta">reflex · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Estimate flood extent using terrain and river network geometry.</p>
+<div class="links"><a href="https://github.com/c-hydro/reflex">Code</a><a href="https://github.com/c-hydro/reflex#readme">README</a><a href="https://doi.org/10.1111/jfr3.13034">Paper</a></div><div class="related">Related &nbsp;<a href="hydrology.html#flomart">FloMart</a></div>
+</article><article class="card" data-card id="shygeo" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/shygeo">SHYGEO</a></h3><span class="version" title="v2.0.1"><a href="https://github.com/c-hydro/shygeo/tree/v2.0.1">Tag 2.0.1</a></span></div>
+<div class="meta">shygeo · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Build static terrain and drainage inputs for Continuum and S3M.</p>
+<div class="links"><a href="https://github.com/c-hydro/shygeo">Code</a><a href="https://github.com/c-hydro/shygeo#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-dev">HMC Fortran</a> · <a href="hydrology.html#s3m-dev">S3M</a></div>
+</article><article class="card" data-card id="shycat" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/shycat">SHYCAT</a></h3></div>
+<div class="meta">shycat · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Calibrate Continuum model parameters for one or more river basins.</p>
+<div class="links"><a href="https://github.com/c-hydro/shycat">Code</a><a href="https://github.com/c-hydro/shycat#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-dev">HMC Fortran</a></div>
+</article><article class="card" data-card id="shyhat" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/shyhat">SHYHAT</a></h3></div>
+<div class="meta">shyhat · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Snow and hydrology checking and analysis tools. The README is still a template.</p>
+<div class="links"><a href="https://github.com/c-hydro/shyhat">Code</a><a href="https://github.com/c-hydro/shyhat#readme">README</a></div>
+</article><article class="card" data-card id="fp-hat" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/fp-hat">HAT</a></h3><span class="version" title="v1.6.4"><a href="https://github.com/c-hydro/fp-hat/releases/tag/v1.6.4">Release 1.6.4</a></span></div>
+<div class="meta">fp-hat · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Analyse hydrological data for Flood-PROOFS applications.</p>
+<div class="links"><a href="https://github.com/c-hydro/fp-hat">Code</a><a href="https://github.com/c-hydro/fp-hat#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#fp-hyde">HyDE</a></div>
+</article><article class="card" data-card id="hmc-lib" data-language="" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/hmc-lib">HMC library</a></h3><span class="version" title="v3.3.1"><a href="https://github.com/c-hydro/hmc-lib/tree/v3.3.1">Tag 3.3.1</a></span></div>
+<div class="meta">hmc-lib · <a href="hydrology.html">#hydrology</a></div>
+<p>Access the supporting library for the Hydrological Model Continuum.</p>
+<div class="links"><a href="https://github.com/c-hydro/hmc-lib">Code</a><a href="https://github.com/c-hydro/hmc-lib#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-dev">HMC Fortran</a></div>
+</article><article class="card" data-card id="hmc-datasets" data-language="Data" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/hmc-datasets">HMC datasets</a></h3><span class="version" title="v1.0.1"><a href="https://github.com/c-hydro/hmc-datasets/tree/v1.0.1">Tag 1.0.1</a></span></div>
+<div class="meta">hmc-datasets · Data · <a href="hydrology.html">#hydrology</a></div>
+<p>Use sample datasets to test Continuum simulations.</p>
+<div class="links"><a href="https://github.com/c-hydro/hmc-datasets">Code</a><a href="https://github.com/c-hydro/hmc-datasets#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-dev">HMC Fortran</a></div>
+</article><article class="card" data-card id="hmc-debugger" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/hmc-debugger">HMC debugger</a></h3><span class="version" title="v1.6.0"><a href="https://github.com/c-hydro/hmc-debugger/tree/v1.6.0">Tag 1.6.0</a></span></div>
+<div class="meta">hmc-debugger · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Inspect and plot two-dimensional variables from Continuum runs.</p>
+<div class="links"><a href="https://github.com/c-hydro/hmc-debugger">Code</a><a href="https://github.com/c-hydro/hmc-debugger#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-dev">HMC Fortran</a></div>
+</article><article class="card" data-card id="s3m-lib" data-language="" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/s3m-lib">S3M library</a></h3></div>
+<div class="meta">s3m-lib · <a href="hydrology.html">#hydrology</a></div>
+<p>Deploy and distribute the S3M model library.</p>
+<div class="links"><a href="https://github.com/c-hydro/s3m-lib">Code</a><a href="https://github.com/c-hydro/s3m-lib#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#s3m-dev">S3M</a></div>
+</article><article class="card" data-card id="fp-geo-s3m" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/fp-geo-s3m">S3M cartography</a></h3><span class="version" title="v1.0.0"><a href="https://github.com/c-hydro/fp-geo-s3m/releases/tag/v1.0.0">Release 1.0.0</a></span></div>
+<div class="meta">fp-geo-s3m · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Prepare cartographic layers for the cryospheric model.</p>
+<div class="links"><a href="https://github.com/c-hydro/fp-geo-s3m">Code</a><a href="https://github.com/c-hydro/fp-geo-s3m#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#s3m-dev">S3M</a></div>
+</article><article class="card" data-card id="geo-hmc-gui" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/geo-hmc-gui">HMC GIS tools</a></h3><span class="version" title="v1.0.0"><a href="https://github.com/c-hydro/geo-hmc-gui/tree/v1.0.0">Tag 1.0.0</a></span></div>
+<div class="meta">geo-hmc-gui · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Prepare geographical data for Continuum with QGIS and Python.</p>
+<div class="links"><a href="https://github.com/c-hydro/geo-hmc-gui">Code</a><a href="https://github.com/c-hydro/geo-hmc-gui#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-dev">HMC Fortran</a></div>
+</article><article class="card" data-card id="RiverNetwork" data-language="MATLAB" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/RiverNetwork">RiverNetwork</a></h3></div>
+<div class="meta">RiverNetwork · MATLAB · <a href="hydrology.html">#hydrology</a></div>
+<p>Reconstruct river network topology and match reaches across networks in MATLAB.</p>
+<div class="links"><a href="https://github.com/c-hydro/RiverNetwork">Code</a><a href="https://github.com/c-hydro/RiverNetwork#readme">README</a></div>
+</article><article class="card" data-card id="fp-labs-hydrology" data-language="Jupyter Notebook" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/fp-labs-hydrology">Hydrology labs</a></h3></div>
+<div class="meta">fp-labs-hydrology · Jupyter Notebook · <a href="hydrology.html">#hydrology</a></div>
+<p>Learn hydrological analysis with hands-on Python notebooks.</p>
+<div class="links"><a href="https://github.com/c-hydro/fp-labs-hydrology">Code</a><a href="https://github.com/c-hydro/fp-labs-hydrology#readme">README</a></div>
+</article><article class="card" data-card id="hmc-training-local" data-language="Jupyter Notebook" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/hmc-training-local">HMC local training</a></h3></div>
+<div class="meta">hmc-training-local · Jupyter Notebook · <a href="hydrology.html">#hydrology</a></div>
+<p>Run Continuum training exercises in a portable Docker environment.</p>
+<div class="links"><a href="https://github.com/c-hydro/hmc-training-local">Code</a><a href="https://github.com/c-hydro/hmc-training-local#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-training-server">HMC training server</a></div>
+</article><article class="card" data-card id="hmc-training-server" data-language="Python" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/hmc-training-server">HMC training server</a></h3></div>
+<div class="meta">hmc-training-server · Python · <a href="hydrology.html">#hydrology</a></div>
+<p>Host Continuum training notebooks with JupyterHub and DockerSpawner.</p>
+<div class="links"><a href="https://github.com/c-hydro/hmc-training-server">Code</a><a href="https://github.com/c-hydro/hmc-training-server#readme">README</a></div><div class="related">Related &nbsp;<a href="hydrology.html#hmc-training-local">HMC local training</a></div>
+</article><article class="card" data-card id="fp-system-library" data-language="Shell" data-docs="0">
+<div class="top"><h3><a href="https://github.com/c-hydro/fp-system-library">System libraries</a></h3><span class="version" title="v1.0.8"><a href="https://github.com/c-hydro/fp-system-library/releases/tag/v1.0.8">Release 1.0.8</a></span></div>
+<div class="meta">fp-system-library · Shell · <a href="hydrology.html">#hydrology</a></div>
+<p>Build the geospatial and scientific libraries required by Flood-PROOFS tools.</p>
+<div class="links"><a href="https://github.com/c-hydro/fp-system-library">Code</a><a href="https://github.com/c-hydro/fp-system-library#readme">README</a></div><div class="related">Related &nbsp;<a href="other.html#fp-system-env">Environment setup</a> · <a href="other.html#fp-system-app">Application setup</a></div>
+</article></div></section>
+<footer>Maintained by <a href="https://www.cimafoundation.org/en/">CIMA Research Foundation</a> · <a href="https://github.com/c-hydro/c-hydro.github.io">Website source</a> · <a href="https://github.com/c-hydro/c-hydro.github.io/blob/main/REPOSITORIES_SUMMARY.md">Repository index</a></footer>
+</main></body></html>

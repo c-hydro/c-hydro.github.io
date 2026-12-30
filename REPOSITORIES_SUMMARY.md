@@ -1,74 +1,57 @@
-# C‑Hy(drology)Dro(ught)
+# C-Hydro repository index
 
-A curated entry point to the **c-hydro** open‑source ecosystem maintained by **CIMA Research Foundation** (Departments of Hydrology & Hydraulics, and Drought).
+[Browse the catalogue](https://c-hydro.github.io/) · [Workflows](https://c-hydro.github.io/workflows.html)
 
-## Classification rule
+Classification rule: #hydrology covers hydrological models and forecasting, #drought covers drought monitoring, and #other groups supporting tools. These catalogue labels reflect repository READMEs, declared topics and project descriptions.
 
-Repositories are classified by declared tags/topics.
-Any repository **without** the tag `#hydrology` or `#drought` is listed under **Other tools** by default.
+## Hydro
 
----
-
-This repository index is organized by **area**:
-- **Hydrology & Forecasting**
-- **Drought**
-- **Other tools**
-
-> The authoritative documentation, installation instructions, and licenses live in each repository.
-
----
-
-## Hydrology & Forecasting
-
-- **HMC (Next Generation)** — Hydrological Model Continuum (core model implementation)  
-  Repo: https://github.com/c-hydro/hmc  
-  Related: legacy/Fortran sources https://github.com/c-hydro/hmc-dev
-
-- **fp-hmc** — Flood‑PROOFS forecasting chain component: Python wrapper to configure and run HMC  
-  Repo: https://github.com/c-hydro/fp-hmc
-
-- **S3M (s3m-dev)** — Spatially explicit, hydrology‑oriented cryospheric model for seasonal snow and glacier evolution; designed for coupling with distributed hydrologic models  
-  Repo: https://github.com/c-hydro/s3m-dev
-
-- **fp-s3m** — Python wrapper package for running S3M in operational modelling systems  
-  Repo: https://github.com/c-hydro/fp-s3m
-
-Reference example (external to c-hydro): **airGR** (R rainfall–runoff modelling suite)  
-Docs: https://hydrogr.github.io/airGR/
-
----
+- **SHYBOX** — Combine station observations, forecasts and snow models in reproducible hydrological workflows. [Code](https://github.com/c-hydro/shybox) · [README](https://github.com/c-hydro/shybox#readme) · [Read the Docs](https://shybox.readthedocs.io/en/latest/index.html) · [Release 1.7.7](https://github.com/c-hydro/shybox/releases/tag/main/1.7.7)
+- **SHYDATA** — Download versioned example datasets for running and comparing SHYBOX workflows. [Code](https://github.com/c-hydro/shydata) · [README](https://github.com/c-hydro/shydata#readme) · [Release 0.0.4](https://github.com/c-hydro/shydata/releases/tag/v0.0.4)
+- **HMC** — Explore the next generation of the Hydrological Model Continuum for flood forecasting. [Code](https://github.com/c-hydro/hmc) · [README](https://github.com/c-hydro/hmc#readme)
+- **HMC Fortran** — Simulate runoff, soil moisture, snow and river routing with the distributed Continuum model. [Code](https://github.com/c-hydro/hmc-dev) · [README](https://github.com/c-hydro/hmc-dev#readme) · [Release 3.4.3](https://github.com/c-hydro/hmc-dev/releases/tag/v3.4.3)
+- **S3M** — Model seasonal snow and glacier evolution and couple meltwater estimates to hydrological simulations. [Code](https://github.com/c-hydro/s3m-dev) · [README](https://github.com/c-hydro/s3m-dev#readme) · [Release 5.3.4](https://github.com/c-hydro/s3m-dev/releases/tag/v5.3.4)
+- **FloMart** — Map flood hazards in near real time from hydrometeorological forecasts. [Code](https://github.com/c-hydro/flomart) · [README](https://github.com/c-hydro/flomart#readme) · [Read the Docs](https://flomart.readthedocs.io/en/latest/) · [Release 2.3.5](https://github.com/c-hydro/flomart/releases/tag/v2.3.5)
+- **HyDE** — Prepare observations and forecasts for Flood-PROOFS modelling chains. [Code](https://github.com/c-hydro/fp-hyde) · [README](https://github.com/c-hydro/fp-hyde#readme) · [Read the Docs](https://fp-hyde.readthedocs.io/en/latest/) · [Release 2.1.0](https://github.com/c-hydro/fp-hyde/releases/tag/v2.1.0)
+- **HMC wrapper** — Configure and run Continuum from Python in operational forecasting systems. [Code](https://github.com/c-hydro/fp-hmc) · [README](https://github.com/c-hydro/fp-hmc#readme) · [Read the Docs](https://fp-hmc.readthedocs.io/en/latest/index.html) · [Release 3.2.0](https://github.com/c-hydro/fp-hmc/releases/tag/v3.2.0)
+- **S3M wrapper** — Launch and manage S3M simulations from Python. [Code](https://github.com/c-hydro/fp-s3m) · [README](https://github.com/c-hydro/fp-s3m#readme) · [Tag 1.3.1](https://github.com/c-hydro/fp-s3m/tree/v1.3.1)
+- **PRISM** — Interpolate station rainfall measurements onto grids for hydrological models. [Code](https://github.com/c-hydro/prism) · [README](https://github.com/c-hydro/prism#readme) · [Tag 1.0.0](https://github.com/c-hydro/prism/tree/v1.0.0)
+- **RainFARM** — Downscale precipitation fields into ensembles of finer-scale rainfall scenarios. [Code](https://github.com/c-hydro/rfarm) · [README](https://github.com/c-hydro/rfarm#readme) · [Release 4.5.0](https://github.com/c-hydro/rfarm/releases/tag/v4.5.0)
+- **REFlEx** — Estimate flood extent using terrain and river network geometry. [Code](https://github.com/c-hydro/reflex) · [README](https://github.com/c-hydro/reflex#readme) · [Paper](https://doi.org/10.1111/jfr3.13034) · [Tag 2.1.0](https://github.com/c-hydro/reflex/tree/v2.1.0)
+- **SHYGEO** — Build static terrain and drainage inputs for Continuum and S3M. [Code](https://github.com/c-hydro/shygeo) · [README](https://github.com/c-hydro/shygeo#readme) · [Tag 2.0.1](https://github.com/c-hydro/shygeo/tree/v2.0.1)
+- **SHYCAT** — Calibrate Continuum model parameters for one or more river basins. [Code](https://github.com/c-hydro/shycat) · [README](https://github.com/c-hydro/shycat#readme)
+- **SHYHAT** — Snow and hydrology checking and analysis tools. The README is still a template. [Code](https://github.com/c-hydro/shyhat) · [README](https://github.com/c-hydro/shyhat#readme)
+- **HAT** — Analyse hydrological data for Flood-PROOFS applications. [Code](https://github.com/c-hydro/fp-hat) · [README](https://github.com/c-hydro/fp-hat#readme) · [Release 1.6.4](https://github.com/c-hydro/fp-hat/releases/tag/v1.6.4)
+- **HMC library** — Access the supporting library for the Hydrological Model Continuum. [Code](https://github.com/c-hydro/hmc-lib) · [README](https://github.com/c-hydro/hmc-lib#readme) · [Tag 3.3.1](https://github.com/c-hydro/hmc-lib/tree/v3.3.1)
+- **HMC datasets** — Use sample datasets to test Continuum simulations. [Code](https://github.com/c-hydro/hmc-datasets) · [README](https://github.com/c-hydro/hmc-datasets#readme) · [Tag 1.0.1](https://github.com/c-hydro/hmc-datasets/tree/v1.0.1)
+- **HMC debugger** — Inspect and plot two-dimensional variables from Continuum runs. [Code](https://github.com/c-hydro/hmc-debugger) · [README](https://github.com/c-hydro/hmc-debugger#readme) · [Tag 1.6.0](https://github.com/c-hydro/hmc-debugger/tree/v1.6.0)
+- **S3M library** — Deploy and distribute the S3M model library. [Code](https://github.com/c-hydro/s3m-lib) · [README](https://github.com/c-hydro/s3m-lib#readme)
+- **S3M cartography** — Prepare cartographic layers for the cryospheric model. [Code](https://github.com/c-hydro/fp-geo-s3m) · [README](https://github.com/c-hydro/fp-geo-s3m#readme) · [Release 1.0.0](https://github.com/c-hydro/fp-geo-s3m/releases/tag/v1.0.0)
+- **HMC GIS tools** — Prepare geographical data for Continuum with QGIS and Python. [Code](https://github.com/c-hydro/geo-hmc-gui) · [README](https://github.com/c-hydro/geo-hmc-gui#readme) · [Tag 1.0.0](https://github.com/c-hydro/geo-hmc-gui/tree/v1.0.0)
+- **RiverNetwork** — Reconstruct river network topology and match reaches across networks in MATLAB. [Code](https://github.com/c-hydro/RiverNetwork) · [README](https://github.com/c-hydro/RiverNetwork#readme)
+- **Hydrology labs** — Learn hydrological analysis with hands-on Python notebooks. [Code](https://github.com/c-hydro/fp-labs-hydrology) · [README](https://github.com/c-hydro/fp-labs-hydrology#readme)
+- **HMC local training** — Run Continuum training exercises in a portable Docker environment. [Code](https://github.com/c-hydro/hmc-training-local) · [README](https://github.com/c-hydro/hmc-training-local#readme)
+- **HMC training server** — Host Continuum training notebooks with JupyterHub and DockerSpawner. [Code](https://github.com/c-hydro/hmc-training-server) · [README](https://github.com/c-hydro/hmc-training-server#readme)
+- **System libraries** — Build the geospatial and scientific libraries required by Flood-PROOFS tools. [Code](https://github.com/c-hydro/fp-system-library) · [README](https://github.com/c-hydro/fp-system-library#readme) · [Release 1.0.8](https://github.com/c-hydro/fp-system-library/releases/tag/v1.0.8)
 
 ## Drought
 
-- **DRYES** — DRought intensitY Evaluation System: Python package for drought analysis & monitoring workflows  
-  Repo: https://github.com/c-hydro/dryes
+- **DRYES** — Calculate drought intensity indicators from meteorological and satellite raster data. [Code](https://github.com/c-hydro/dryes) · [README](https://github.com/c-hydro/dryes#readme) · [Release 3.2.4](https://github.com/c-hydro/dryes/releases/tag/v3.2.4)
+- **D3Tools** — Coordinate datasets, time steps, logging and execution across drought monitoring workflows. [Code](https://github.com/c-hydro/d3tools) · [README](https://github.com/c-hydro/d3tools#readme) · [Documentation](https://c-hydro.github.io/d3tools/) · [Release 3.0.0](https://github.com/c-hydro/d3tools/releases/tag/v3.0.0)
+- **DOOR** — Download and preprocess observations and forecasts from satellite and meteorological sources. [Code](https://github.com/c-hydro/door) · [README](https://github.com/c-hydro/door#readme) · [Release 2.3.11](https://github.com/c-hydro/door/releases/tag/v2.3.11)
+- **DAM** — Process, align and aggregate environmental datasets for drought analysis. [Code](https://github.com/c-hydro/dam) · [README](https://github.com/c-hydro/dam#readme) · [Release 1.4.0-alpha.3](https://github.com/c-hydro/dam/releases/tag/v1.4.0-alpha.3)
 
-- **DAM** — Data Analysis Middleware used in the drought toolchain (designed to work with DRYES and DOOR)  
-  Repo: https://github.com/c-hydro/dam
+## Supporting tools
 
-- **D3Tools** — Shared, general‑purpose utilities used across DOOR/DAM/DRYES repositories  
-  Repo: https://github.com/c-hydro/d3tools
-
----
-
-## Other tools
-
-- **Head** — HSAF Engines for Analyzing Datasets  
-  Repo: https://github.com/c-hydro/head
-
-- **Flomart** — FLOod MAp in Real Time: near real‑time flood hazard mapping integrated into an operational chain  
-  Repo: https://github.com/c-hydro/flomart
-
-- **RULER** — RUntime anaLyzER  
-  Repo: https://github.com/c-hydro/ruler
-
----
-
-## Website
-
-A static GitHub Pages site (HTML/CSS/JS) is available in the `c-hydro.github.io` repository.  
-Suggested IA:
-- Home: summary + navigation by area  
-- Area pages: Hydrology, Drought, Other  
-- Workflows: reference workflows linking back to repositories
-
+- **Recolour** — Reprocess and analyse soil moisture products from satellite and ground observations. [Code](https://github.com/c-hydro/recolour) · [README](https://github.com/c-hydro/recolour#readme) · [Release 2.6.0](https://github.com/c-hydro/recolour/releases/tag/v2.6.0)
+- **HEAD** — Analyse H SAF satellite datasets and evaluate hydrological products. [Code](https://github.com/c-hydro/head) · [README](https://github.com/c-hydro/head#readme) · [Release 1.6.0](https://github.com/c-hydro/head/releases/tag/v1.6.0)
+- **BULLETIN** — Prepare operational bulletins for impact-based natural hazard forecasts. [Code](https://github.com/c-hydro/bulletin) · [README](https://github.com/c-hydro/bulletin#readme) · [Release 5.0.0](https://github.com/c-hydro/bulletin/releases/tag/v5.0.0)
+- **SLIPER** — Support landslide monitoring, prediction and early response. [Code](https://github.com/c-hydro/sliper) · [README](https://github.com/c-hydro/sliper#readme) · [Read the Docs](https://sliper.readthedocs.io/en/latest/) · [Release 3.3.1](https://github.com/c-hydro/sliper/releases/tag/3.3.1)
+- **RULER** — Monitor resource use and analyse the runtime of operational processes. [Code](https://github.com/c-hydro/ruler) · [README](https://github.com/c-hydro/ruler#readme) · [Tag 1.0.0](https://github.com/c-hydro/ruler/tree/v1.0.0)
+- **PHAST** — Access the PHAST Python package and Flood-PROOFS installation notes. [Code](https://github.com/c-hydro/phast) · [README](https://github.com/c-hydro/phast#readme) · [Release 1.0.0](https://github.com/c-hydro/phast/releases/tag/v1.0.0)
+- **Water communication** — Generate figures and communication materials for water-related research. [Code](https://github.com/c-hydro/water-comm) · [README](https://github.com/c-hydro/water-comm#readme) · [Release 1.0.6](https://github.com/c-hydro/water-comm/releases/tag/v1.0.6)
+- **Application setup** — Install Flood-PROOFS applications and configure their runtime environments. [Code](https://github.com/c-hydro/fp-system-app) · [README](https://github.com/c-hydro/fp-system-app#readme) · [Release 1.0.6](https://github.com/c-hydro/fp-system-app/releases/tag/v1.0.6)
+- **Environment setup** — Set up virtual environments for Flood-PROOFS applications. [Code](https://github.com/c-hydro/fp-system-env) · [README](https://github.com/c-hydro/fp-system-env#readme) · [Release 1.6.1](https://github.com/c-hydro/fp-system-env/releases/tag/v1.6.1)
+- **Flood-PROOFS Docker** — Configure container environments for the Flood-PROOFS modelling system. [Code](https://github.com/c-hydro/fp-docker) · [README](https://github.com/c-hydro/fp-docker#readme) · [Tag 2.0.0](https://github.com/c-hydro/fp-docker/tree/v2.0.0)
+- **Data analysis labs** — Browse introductory notebooks for data analysis. [Code](https://github.com/c-hydro/fp-labs-generic) · [Tag 1.0.0](https://github.com/c-hydro/fp-labs-generic/tree/v1.0.0)
+- **Repository template** — Start a new repository using the C-Hydro project template. [Code](https://github.com/c-hydro/template) · [README](https://github.com/c-hydro/template#readme) · [Release 1.0.0](https://github.com/c-hydro/template/releases/tag/v1.0)

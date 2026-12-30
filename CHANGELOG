@@ -8,7 +8,19 @@ and uses semantic versioning where applicable.
 
 ---
 
-## [2.0.0] – Current release
+## Unreleased
+
+- Index public C-Hydro repositories across Hydro, Drought and supporting tools.
+- Link package READMEs, documentation, releases, source tags and related projects.
+- Add language and documentation filters and a mobile navigation menu.
+- Match the CIMA branding and layout of the SHYBOX documentation.
+- Generate HTML and the Markdown index from one catalogue.
+
+## [2.0.1] – 2025-12-24
+
+- Add author credits, code owners, changelog and license.
+
+## [2.0.0]
 
 ### Added
 - New curated website structure organized by **domain areas**: Hydrology & Forecasting, Drought, and Other tools

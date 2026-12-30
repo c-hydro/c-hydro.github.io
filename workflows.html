@@ -1,128 +1,22 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Workflows — C‑Hy(drology)Dro(ught)</title>
-  <meta name="description" content="C‑Hy(drology)Dro(ught) — an open-source hub for hydrology, forecasting, and drought tools maintained by CIMA Research Foundation."/>
-  <link rel="icon" href="assets/cima-logo.png" />
-  <link rel="stylesheet" href="assets/styles.css" />
-</head>
-<body>
-  <a class="skip-link" href="#content">Skip to content</a>
-
-  <header class="header">
-    <div class="container">
-      <div class="brand">
-        <img src="assets/cima-logo.png" alt="CIMA Research Foundation logo" />
-        <div>
-          <h1>C‑Hy(drology)Dro(ught)</h1>
-          <p>Open-source hub for hydrology, forecasting, and drought tools (c-hydro)</p>
-        </div>
-      </div>
-
-      <nav class="nav" aria-label="Primary">
-          <a href="index.html">Home</a>
-          <a href="hydrology.html">Hydrology & Forecasting</a>
-          <a href="drought.html">Drought</a>
-          <a href="other.html">Other</a>
-          <a href="workflows.html" aria-current="page">Workflows</a>
-          <a href="https://github.com/c-hydro">GitHub Org</a>
-          <a href="https://www.cimafoundation.org/en/">CIMA</a>
-      </nav>
-
-      <section class="hero">
-        <h2>Workflow references</h2>
-        <p>Quick, English-language references that point to the right repository for details.</p>
-      </section>
-    </div>
-  </header>
-
-  <main id="content" class="main">
-    <div class="container">
-      <section>
-  <h2 class="section-title" id="hydrology">Reference workflows</h2>
-  <p class="lead">
-    These are “how the pieces usually fit together” references. Each repository contains the authoritative, detailed instructions.
-  </p>
-
-  <div class="note">
-    <b>Classification rule:</b> repositories are grouped by declared tags/topics. Without <code>#hydrology</code> or <code>#drought</code>, a repository is listed under <b>Other tools</b>.
-  </div>
-
-  <div class="grid">
-    <article class="card">
-      <h3>Hydrology & Forecasting workflow</h3>
-      <p>Typical operational chain around Hydrological Model Continuum (HMC) and the Flood‑PROOFS stack.</p>
-      <ol style="margin:0; padding-left: 18px; color: var(--muted); font-size: 14px;">
-        <li><b>Collect & prepare inputs</b> (observations, NWP, static layers) — often via HyDE-like data engines.</li>
-        <li><b>Run the hydrological core</b> (HMC) using wrappers such as <code>fp-hmc</code>.</li>
-        <li><b>Optional cryospheric coupling</b>: run S3M (snow/glacier) and feed outputs into hydrologic modelling.</li>
-        <li><b>Post-process</b>: quality control, aggregation, indicators, verification.</li>
-        <li><b>Publish & visualize</b>: dashboards, maps, reports, or downstream services.</li>
-      </ol>
-      <div class="actions" style="margin-top:12px;">
-        <a class="btn primary" href="hydrology.html">Hydrology repositories</a>
-        <a class="btn" href="https://github.com/c-hydro/fp-hmc">fp-hmc</a>
-      </div>
-    </article>
-
-    <article class="card" id="drought">
-      <h3>Drought analysis workflow</h3>
-      <p>Typical pipeline for drought monitoring with DRYES and companions.</p>
-      <ol style="margin:0; padding-left: 18px; color: var(--muted); font-size: 14px;">
-        <li><b>Acquire time series / rasters</b> from meteorological, satellite, or model products (often via DOOR).</li>
-        <li><b>Standardize datasets</b> and compute intermediate layers with DAM (middleware utilities).</li>
-        <li><b>Compute drought indicators</b> (indices, anomalies, persistence metrics) with DRYES.</li>
-        <li><b>Summarize & report</b> by administrative units / basins; create maps and time series.</li>
-      </ol>
-      <div class="actions" style="margin-top:12px;">
-        <a class="btn primary" href="drought.html">Drought repositories</a>
-        <a class="btn" href="https://github.com/c-hydro/dryes">DRYES</a>
-      </div>
-    </article>
-
-    <article class="card">
-      <h3>Near real-time flood hazard mapping</h3>
-      <p>Example workflow where model outputs are turned into hazard maps.</p>
-      <ol style="margin:0; padding-left: 18px; color: var(--muted); font-size: 14px;">
-        <li>Hydro‑meteorological forecasts feed the operational chain.</li>
-        <li>Hydrologic simulation produces discharge/runoff estimates.</li>
-        <li><b>Flomart</b> generates flood hazard maps in near real time for dissemination and decision support.</li>
-      </ol>
-      <div class="actions" style="margin-top:12px;">
-        <a class="btn primary" href="other.html">Other tools</a>
-        <a class="btn" href="https://github.com/c-hydro/flomart">Flomart</a>
-      </div>
-    </article>
-
-    <article class="card">
-      <h3>Reproducibility checklist</h3>
-      <p>Good practice for operational and research workflows.</p>
-      <ul style="margin:0; padding-left: 18px; color: var(--muted); font-size: 14px;">
-        <li>Pin versions (tags/releases), capture run settings and input data provenance.</li>
-        <li>Use configuration files, avoid hard-coded paths, document dependencies.</li>
-        <li>Add simple smoke tests and example runs (small domains) for CI.</li>
-      </ul>
-    </article>
-  </div>
-</section>
-    </div>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="row">
-        <small>
-          Maintained by the <a href="https://github.com/c-hydro">c-hydro</a> GitHub organization — CIMA Research Foundation.
-        </small>
-        <small>
-          License info and contribution guidelines are available in each repository.
-        </small>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/site.js" defer></script>
-</body>
-</html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workflows · C-Hydro | CIMA Research Foundation</title>
+<meta name="description" content="Follow the packages from source data to model outputs. Find package source code, READMEs, documentation and releases.">
+<link rel="icon" href="assets/cima-logo-white.png">
+<link rel="stylesheet" href="assets/styles.css"><script defer src="assets/site.js"></script>
+</head><body>
+<a class="skip" href="#content">Skip to content</a>
+<aside><div class="brand"><a href="index.html"><img src="assets/cima-logo-white.png" alt="CIMA Research Foundation"><b>C-Hydro</b></a>
+<button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button></div>
+<nav id="navigation" aria-label="Main"><h2>Catalogue</h2><a href="index.html">All packages<span>43</span></a><a href="hydrology.html">Hydro<span>27</span></a><a href="drought.html">Drought<span>4</span></a><a href="other.html">Supporting tools<span>12</span></a><a href="workflows.html" aria-current="page">Workflows<span></span></a>
+<h2>Resources</h2><a href="https://github.com/c-hydro">GitHub organization ↗</a>
+<a href="https://www.cimafoundation.org/en/">CIMA Foundation ↗</a>
+<a href="https://github.com/c-hydro/c-hydro.github.io/issues">Suggest an update ↗</a></nav></aside>
+<main id="content">
+<div class="crumb"><div><a href="index.html">C-Hydro</a> &nbsp; / &nbsp; Workflows</div><a href="https://github.com/c-hydro/c-hydro.github.io/blob/main/catalogue.json">View on GitHub ↗</a></div>
+<header class="hero"><img src="assets/CVA-170.jpg" alt="Alpine lake below snow-streaked mountain ridges">
+<div><h1>Workflows</h1><p>Follow the packages from source data to model outputs</p></div></header>
+<section id="hydrology"><h2>Hydro</h2><ol><li><strong>Prepare model inputs</strong><p>Build terrain layers with <a href="hydrology.html#shygeo">SHYGEO</a> and prepare weather data with <a href="hydrology.html#fp-hyde">HyDE</a>. For station rainfall, explore <a href="hydrology.html#prism">PRISM</a>.</p></li><li><strong>Run the models</strong><p>Use <a href="hydrology.html#fp-hmc">HMC wrapper</a> with <a href="hydrology.html#hmc-dev">HMC Fortran</a> for runoff and routing. Use <a href="hydrology.html#fp-s3m">S3M wrapper</a> with <a href="hydrology.html#s3m-dev">S3M</a> for snow and glacier evolution.</p></li><li><strong>Check outputs</strong><p>Use <a href="hydrology.html#hmc-debugger">HMC debugger</a> to inspect model grids. Explore flood mapping with <a href="hydrology.html#flomart">FloMart</a> and <a href="hydrology.html#reflex">REFlEx</a>.</p></li><li><strong>Reproduce a case study</strong><p>Pair the workflows in <a href="hydrology.html#shybox">SHYBOX</a> with the matching version of <a href="hydrology.html#shydata">SHYDATA</a>. Check the example paths and model requirements in the README.</p></li></ol></section><section id="drought"><h2>Drought</h2><ol><li><strong>Collect</strong><p>Use <a href="drought.html#door">DOOR</a> to retrieve meteorological or satellite products for the selected period.</p></li><li><strong>Prepare</strong><p>Use <a href="drought.html#dam">DAM</a> to process the datasets and align spatial grids and time intervals.</p></li><li><strong>Calculate indicators</strong><p>Use <a href="drought.html#dryes">DRYES</a> to calculate drought indices. Check the input units and reference period for each index.</p></li><li><strong>Coordinate the workflow</strong><p>Use <a href="drought.html#d3tools">D3Tools</a> for common configuration, data access, time steps and logging across these packages.</p></li></ol></section>
+<footer>Maintained by <a href="https://www.cimafoundation.org/en/">CIMA Research Foundation</a> · <a href="https://github.com/c-hydro/c-hydro.github.io">Website source</a> · <a href="https://github.com/c-hydro/c-hydro.github.io/blob/main/REPOSITORIES_SUMMARY.md">Repository index</a></footer>
+</main></body></html>

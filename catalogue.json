@@ -1,0 +1,504 @@
+[
+  {
+    "name": "shybox",
+    "title": "SHYBOX",
+    "area": "Hydro",
+    "description": "Combine station observations, forecasts and snow models in reproducible hydrological workflows.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "shydata",
+      "hmc-dev",
+      "s3m-dev"
+    ],
+    "docs": "https://shybox.readthedocs.io/en/latest/index.html",
+    "release": "main/1.7.7"
+  },
+  {
+    "name": "shydata",
+    "title": "SHYDATA",
+    "area": "Hydro",
+    "description": "Download versioned example datasets for running and comparing SHYBOX workflows.",
+    "language": "Data",
+    "readme": true,
+    "related": [
+      "shybox"
+    ],
+    "release": "v0.0.4"
+  },
+  {
+    "name": "hmc",
+    "title": "HMC",
+    "area": "Hydro",
+    "description": "Explore the next generation of the Hydrological Model Continuum for flood forecasting.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "hmc-dev"
+    ]
+  },
+  {
+    "name": "hmc-dev",
+    "title": "HMC Fortran",
+    "area": "Hydro",
+    "description": "Simulate runoff, soil moisture, snow and river routing with the distributed Continuum model.",
+    "language": "Fortran",
+    "readme": true,
+    "related": [
+      "fp-hmc",
+      "hmc-datasets"
+    ],
+    "release": "v3.4.3"
+  },
+  {
+    "name": "s3m-dev",
+    "title": "S3M",
+    "area": "Hydro",
+    "description": "Model seasonal snow and glacier evolution and couple meltwater estimates to hydrological simulations.",
+    "language": "Fortran",
+    "readme": true,
+    "related": [
+      "fp-s3m",
+      "shygeo"
+    ],
+    "release": "v5.3.4"
+  },
+  {
+    "name": "flomart",
+    "title": "FloMart",
+    "area": "Hydro",
+    "description": "Map flood hazards in near real time from hydrometeorological forecasts.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "reflex"
+    ],
+    "docs": "https://flomart.readthedocs.io/en/latest/",
+    "release": "v2.3.5"
+  },
+  {
+    "name": "fp-hyde",
+    "title": "HyDE",
+    "area": "Hydro",
+    "description": "Prepare observations and forecasts for Flood-PROOFS modelling chains.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "fp-hat",
+      "fp-hmc"
+    ],
+    "docs": "https://fp-hyde.readthedocs.io/en/latest/",
+    "release": "v2.1.0"
+  },
+  {
+    "name": "fp-hmc",
+    "title": "HMC wrapper",
+    "area": "Hydro",
+    "description": "Configure and run Continuum from Python in operational forecasting systems.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "hmc-dev"
+    ],
+    "docs": "https://fp-hmc.readthedocs.io/en/latest/index.html",
+    "release": "v3.2.0"
+  },
+  {
+    "name": "fp-s3m",
+    "title": "S3M wrapper",
+    "area": "Hydro",
+    "description": "Launch and manage S3M simulations from Python.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "s3m-dev"
+    ],
+    "tag": "v1.3.1"
+  },
+  {
+    "name": "prism",
+    "title": "PRISM",
+    "area": "Hydro",
+    "description": "Interpolate station rainfall measurements onto grids for hydrological models.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "shybox"
+    ],
+    "tag": "v1.0.0"
+  },
+  {
+    "name": "rfarm",
+    "title": "RainFARM",
+    "area": "Hydro",
+    "description": "Downscale precipitation fields into ensembles of finer-scale rainfall scenarios.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "shybox"
+    ],
+    "release": "v4.5.0"
+  },
+  {
+    "name": "reflex",
+    "title": "REFlEx",
+    "area": "Hydro",
+    "description": "Estimate flood extent using terrain and river network geometry.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "flomart"
+    ],
+    "paper": "https://doi.org/10.1111/jfr3.13034",
+    "tag": "v2.1.0"
+  },
+  {
+    "name": "shygeo",
+    "title": "SHYGEO",
+    "area": "Hydro",
+    "description": "Build static terrain and drainage inputs for Continuum and S3M.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "hmc-dev",
+      "s3m-dev"
+    ],
+    "tag": "v2.0.1"
+  },
+  {
+    "name": "shycat",
+    "title": "SHYCAT",
+    "area": "Hydro",
+    "description": "Calibrate Continuum model parameters for one or more river basins.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "hmc-dev"
+    ]
+  },
+  {
+    "name": "shyhat",
+    "title": "SHYHAT",
+    "area": "Hydro",
+    "description": "Snow and hydrology checking and analysis tools. The README is still a template.",
+    "language": "Python",
+    "readme": true
+  },
+  {
+    "name": "fp-hat",
+    "title": "HAT",
+    "area": "Hydro",
+    "description": "Analyse hydrological data for Flood-PROOFS applications.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "fp-hyde"
+    ],
+    "release": "v1.6.4"
+  },
+  {
+    "name": "hmc-lib",
+    "title": "HMC library",
+    "area": "Hydro",
+    "description": "Access the supporting library for the Hydrological Model Continuum.",
+    "language": null,
+    "readme": true,
+    "related": [
+      "hmc-dev"
+    ],
+    "tag": "v3.3.1"
+  },
+  {
+    "name": "hmc-datasets",
+    "title": "HMC datasets",
+    "area": "Hydro",
+    "description": "Use sample datasets to test Continuum simulations.",
+    "language": "Data",
+    "readme": true,
+    "related": [
+      "hmc-dev"
+    ],
+    "tag": "v1.0.1"
+  },
+  {
+    "name": "hmc-debugger",
+    "title": "HMC debugger",
+    "area": "Hydro",
+    "description": "Inspect and plot two-dimensional variables from Continuum runs.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "hmc-dev"
+    ],
+    "tag": "v1.6.0"
+  },
+  {
+    "name": "s3m-lib",
+    "title": "S3M library",
+    "area": "Hydro",
+    "description": "Deploy and distribute the S3M model library.",
+    "language": null,
+    "readme": true,
+    "related": [
+      "s3m-dev"
+    ]
+  },
+  {
+    "name": "fp-geo-s3m",
+    "title": "S3M cartography",
+    "area": "Hydro",
+    "description": "Prepare cartographic layers for the cryospheric model.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "s3m-dev"
+    ],
+    "release": "v1.0.0"
+  },
+  {
+    "name": "geo-hmc-gui",
+    "title": "HMC GIS tools",
+    "area": "Hydro",
+    "description": "Prepare geographical data for Continuum with QGIS and Python.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "hmc-dev"
+    ],
+    "tag": "v1.0.0"
+  },
+  {
+    "name": "RiverNetwork",
+    "title": "RiverNetwork",
+    "area": "Hydro",
+    "description": "Reconstruct river network topology and match reaches across networks in MATLAB.",
+    "language": "MATLAB",
+    "readme": true
+  },
+  {
+    "name": "fp-labs-hydrology",
+    "title": "Hydrology labs",
+    "area": "Hydro",
+    "description": "Learn hydrological analysis with hands-on Python notebooks.",
+    "language": "Jupyter Notebook",
+    "readme": true
+  },
+  {
+    "name": "hmc-training-local",
+    "title": "HMC local training",
+    "area": "Hydro",
+    "description": "Run Continuum training exercises in a portable Docker environment.",
+    "language": "Jupyter Notebook",
+    "readme": true,
+    "related": [
+      "hmc-training-server"
+    ]
+  },
+  {
+    "name": "hmc-training-server",
+    "title": "HMC training server",
+    "area": "Hydro",
+    "description": "Host Continuum training notebooks with JupyterHub and DockerSpawner.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "hmc-training-local"
+    ]
+  },
+  {
+    "name": "fp-system-library",
+    "title": "System libraries",
+    "area": "Hydro",
+    "description": "Build the geospatial and scientific libraries required by Flood-PROOFS tools.",
+    "language": "Shell",
+    "readme": true,
+    "related": [
+      "fp-system-env",
+      "fp-system-app"
+    ],
+    "release": "v1.0.8"
+  },
+  {
+    "name": "dryes",
+    "title": "DRYES",
+    "area": "Drought",
+    "description": "Calculate drought intensity indicators from meteorological and satellite raster data.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "door",
+      "dam",
+      "d3tools"
+    ],
+    "release": "v3.2.4"
+  },
+  {
+    "name": "d3tools",
+    "title": "D3Tools",
+    "area": "Drought",
+    "description": "Coordinate datasets, time steps, logging and execution across drought monitoring workflows.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "door",
+      "dam",
+      "dryes"
+    ],
+    "docs": "https://c-hydro.github.io/d3tools/",
+    "release": "v3.0.0"
+  },
+  {
+    "name": "door",
+    "title": "DOOR",
+    "area": "Drought",
+    "description": "Download and preprocess observations and forecasts from satellite and meteorological sources.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "dam",
+      "dryes"
+    ],
+    "release": "v2.3.11"
+  },
+  {
+    "name": "dam",
+    "title": "DAM",
+    "area": "Drought",
+    "description": "Process, align and aggregate environmental datasets for drought analysis.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "door",
+      "dryes",
+      "d3tools"
+    ],
+    "release": "v1.4.0-alpha.3"
+  },
+  {
+    "name": "recolour",
+    "title": "Recolour",
+    "area": "Supporting tools",
+    "description": "Reprocess and analyse soil moisture products from satellite and ground observations.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "head"
+    ],
+    "release": "v2.6.0"
+  },
+  {
+    "name": "head",
+    "title": "HEAD",
+    "area": "Supporting tools",
+    "description": "Analyse H SAF satellite datasets and evaluate hydrological products.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "recolour"
+    ],
+    "release": "v1.6.0"
+  },
+  {
+    "name": "bulletin",
+    "title": "BULLETIN",
+    "area": "Supporting tools",
+    "description": "Prepare operational bulletins for impact-based natural hazard forecasts.",
+    "language": "Python",
+    "readme": true,
+    "release": "v5.0.0"
+  },
+  {
+    "name": "sliper",
+    "title": "SLIPER",
+    "area": "Supporting tools",
+    "description": "Support landslide monitoring, prediction and early response.",
+    "language": "Python",
+    "readme": true,
+    "docs": "https://sliper.readthedocs.io/en/latest/",
+    "release": "3.3.1"
+  },
+  {
+    "name": "ruler",
+    "title": "RULER",
+    "area": "Supporting tools",
+    "description": "Monitor resource use and analyse the runtime of operational processes.",
+    "language": "Python",
+    "readme": true,
+    "tag": "v1.0.0"
+  },
+  {
+    "name": "phast",
+    "title": "PHAST",
+    "area": "Supporting tools",
+    "description": "Access the PHAST Python package and Flood-PROOFS installation notes.",
+    "language": "Python",
+    "readme": true,
+    "release": "v1.0.0"
+  },
+  {
+    "name": "water-comm",
+    "title": "Water communication",
+    "area": "Supporting tools",
+    "description": "Generate figures and communication materials for water-related research.",
+    "language": "Python",
+    "readme": true,
+    "release": "v1.0.6"
+  },
+  {
+    "name": "fp-system-app",
+    "title": "Application setup",
+    "area": "Supporting tools",
+    "description": "Install Flood-PROOFS applications and configure their runtime environments.",
+    "language": "Shell",
+    "readme": true,
+    "related": [
+      "fp-system-env"
+    ],
+    "release": "v1.0.6"
+  },
+  {
+    "name": "fp-system-env",
+    "title": "Environment setup",
+    "area": "Supporting tools",
+    "description": "Set up virtual environments for Flood-PROOFS applications.",
+    "language": "Shell",
+    "readme": true,
+    "related": [
+      "fp-system-library"
+    ],
+    "release": "v1.6.1"
+  },
+  {
+    "name": "fp-docker",
+    "title": "Flood-PROOFS Docker",
+    "area": "Supporting tools",
+    "description": "Configure container environments for the Flood-PROOFS modelling system.",
+    "language": "Python",
+    "readme": true,
+    "related": [
+      "fp-system-env"
+    ],
+    "tag": "v2.0.0"
+  },
+  {
+    "name": "fp-labs-generic",
+    "title": "Data analysis labs",
+    "area": "Supporting tools",
+    "description": "Browse introductory notebooks for data analysis.",
+    "language": "HTML",
+    "readme": false,
+    "related": [
+      "fp-labs-hydrology"
+    ],
+    "tag": "v1.0.0"
+  },
+  {
+    "name": "template",
+    "title": "Repository template",
+    "area": "Supporting tools",
+    "description": "Start a new repository using the C-Hydro project template.",
+    "language": null,
+    "readme": true,
+    "release": "v1.0"
+  }
+]

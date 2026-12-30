@@ -1,112 +1,31 @@
-# CIMA GitHub Frontpage (c-hydro.github.io)
+# C-Hydro · Hydro & Drought
 
-This repository hosts the **public GitHub Pages website** for the CIMA Research Foundation open-source ecosystem:
+[Explore the catalogue](https://c-hydro.github.io/) · [Hydro](https://c-hydro.github.io/hydrology.html) · [Drought](https://c-hydro.github.io/drought.html) · [Supporting tools](https://c-hydro.github.io/other.html) · [Workflows](https://c-hydro.github.io/workflows.html)
 
-https://c-hydro.github.io/
+CIMA Research Foundation maintains this directory of public [C-Hydro repositories](https://github.com/orgs/c-hydro/repositories). The [complete package index](REPOSITORIES_SUMMARY.md) includes source code, READMEs, documentation, release links and tags. Search the website by project, model or task. Use **With docs** to show packages with a dedicated documentation site.
 
-The site is a curated entry point (“C-Hy(drology)Dro(ught)”) that groups repositories by **domain area** and links users to authoritative repository documentation.
+## Getting started
 
----
+- For hydrological modelling, start with [SHYBOX](https://github.com/c-hydro/shybox#readme), its [Read the Docs guide](https://shybox.readthedocs.io/en/latest/) and [SHYDATA](https://github.com/c-hydro/shydata#readme).
+- For drought monitoring, see [D3Tools](https://c-hydro.github.io/d3tools/) and its companion packages [DOOR](https://github.com/c-hydro/door#readme), [DAM](https://github.com/c-hydro/dam#readme) and [DRYES](https://github.com/c-hydro/dryes#readme).
 
-## Classification rule (IMPORTANT)
+## Update the catalogue
 
-Repositories are classified **only by declared tags/topics**:
+The catalogue is a static snapshot. Visitors do not need a GitHub token. The public repository list, project READMEs and version links were reviewed on 2026-12-30. The website itself is linked in the footer and excluded from the package count.
 
-- `#hydrology` → **Hydrology & Forecasting**
-- `#drought` → **Drought**
-- *(no tag)* → **Other tools** (default)
+1. Work on `dev`. Compare the public repositories with [catalogue.json](catalogue.json). Read each changed package's README and check its GitHub topics, homepage, releases and tags. Use the repository description when there is no useful README.
+2. Add one entry per repository. Set `area` to `Hydro`, `Drought` or `Supporting tools` according to the documented use. The website labels are editorial categories. A related package link describes a connection, not necessarily a required dependency.
+3. Set `readme` only when GitHub renders a README. Include a verified `docs` URL where available. Use the original tag of the latest published release in `release`. If there are only source tags, set `tag` instead. Omit both when no version exists. Display versions use `x.x.x` and retain prerelease suffixes. The actual links preserve GitHub's exact tag names.
+4. Regenerate and check the static files with Python 3.9 or newer.
 
-No implicit or subjective classification is applied.  
-If a repository is not explicitly tagged `#hydrology` or `#drought`, it **must** be listed under **Other tools**.
+```bash
+python3 build.py
+python3 build.py --check
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
----
+Open [the local preview](http://127.0.0.1:8000/). Test the menu, search, filters and links at desktop and mobile widths. Commit the generated HTML and Markdown with the source changes. The existing GitHub Actions workflow checks area labels. GitHub Pages publishes the root of `main`.
 
-## Website structure
+## Design and attribution
 
-Static pages (no build step required):
-
-- `index.html` — landing page and navigation
-- `hydrology.html` — Hydrology & Forecasting catalogue
-- `drought.html` — Drought catalogue
-- `other.html` — Default catalogue for untagged repos
-- `workflows.html` — reference workflows and integration notes
-
-Assets:
-
-- `assets/styles.css` — CIMA-inspired palette and layout
-- `assets/site.js` — client-side filtering/search
-- `assets/` — logos/images
-
----
-
-## How to create a new page
-
-1. Duplicate an existing page (recommended starting point):
-   - copy `hydrology.html` (or any existing page) and rename it, e.g. `mypage.html`
-
-2. Edit the main content:
-   - update the `<main id="content"> ... </main>` section
-
-3. Update metadata and page title:
-   - update `<title>...</title>` in `<head>`
-   - update the hero title/description in the header area
-
-4. Add the page to the navigation:
-   - edit the `<nav class="nav"> ... </nav>` links in the header of the HTML pages
-
-> Note: A legacy “template.html” approach can be used, but the current site is intentionally plain HTML pages for maximum portability and simplicity.
-
----
-
-## How to add or update repositories in the catalogue
-
-When adding a new repository card:
-
-1. Decide the classification based on tags:
-   - If it is tagged `#hydrology`, add it to `hydrology.html`
-   - If it is tagged `#drought`, add it to `drought.html`
-   - Otherwise add it to `other.html`
-
-2. Ensure the page’s tag badge is respected:
-   - Every card in `hydrology.html` must show `#hydrology`
-   - Every card in `drought.html` must show `#drought`
-   - Every card in `other.html` must show `#other`
-
-3. Keep descriptions aligned with repository READMEs:
-   - This website is a **catalogue**, not the source of truth.
-   - Installation/usage details belong in each repository.
-
----
-
-## GitHub API note (public vs private repositories)
-
-GitHub API tokens are required to list **private** repositories, but:
-
-- **GitHub Pages cannot securely store secrets for client-side usage**
-- therefore this public site is intended to catalogue **public repositories only**
-
-This avoids exposing credentials and keeps the site safe and reproducible.
-
----
-
-## Deployment
-
-GitHub Pages is served directly from this repository.
-
-Typical setup:
-- Branch: `main`
-- Folder: `/ (root)`
-
-Pushes to `main` update the website at:
-https://c-hydro.github.io/
-
----
-
-## Quality checks (GitHub Actions)
-
-This repo includes a validation workflow that checks:
-- correct tag badges per area page (`#hydrology`, `#drought`, `#other`)
-- presence of the classification rule in `index.html`
-- presence of the rule in `REPOSITORIES_SUMMARY.md`
-
-The check runs on every push and pull request.
+The site follows the [SHYBOX documentation](https://shybox.readthedocs.io/en/latest/) with CIMA's navy and gray palette, sticky navigation, Lato, Roboto Slab and the Alpine lake banner. See [asset credits](assets/CIMA_BRAND_SOURCES.txt) and the font notices in [assets/fonts](assets/fonts). Each package maintains its own license and installation requirements.
